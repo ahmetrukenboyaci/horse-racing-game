@@ -2,12 +2,16 @@
 
 An interactive horse racing simulator built with modern web technologies. Provides a realistic horse racing experience with real-time animations and comprehensive race management system.
 
+## Preview
+
+![Horse Racing Game Screenshot](./src/assets/images/app-screenshot.png)
+
 ## Features
 
 - **Dynamic Horse Generation**: Create horses with random characteristics
 - **Multiple Race Rounds**: 6-round racing system with different distances
 - **Real-time Animations**: Smooth horse running animations with Vue.js
-- **Auto-play Mode**: Automatically start races
+- **Autoplay Mode**: Automatically start races
 - **Score Board**: Detailed race results and rankings
 - **Responsive Design**: Interface compatible with different screen sizes
 
